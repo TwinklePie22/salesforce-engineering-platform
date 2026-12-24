@@ -1,0 +1,24 @@
+platform:
+  name: Salesforce Engineering Platform
+  code: SEP
+  version: 0.1.0
+  status: Active Development
+
+owner:
+  name: Sahil Bhasin
+
+repository:
+  type: Engineering Platform
+
+engineering:
+  architecture: Layered
+  versioning: Semantic
+  branching: Git Flow
+
+languages:
+  - Markdown
+
+future:
+  - GitHub Actions
+  - Templates
+  - Standards
